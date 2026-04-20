@@ -11,7 +11,7 @@ const AIAnalysisPanel = ({ selectedEvent }) => {
     setReviewStatus(null); // ✅ reset status when new analysis starts
 
     try {
-      const res = await axios.get("http://localhost:8081/api/analyze");
+      const res = await axios.get("https://skylark-backend-t03e.onrender.com/api/analyze");
       setAnalysis(res.data);
     } catch (err) {
       console.error(err);
